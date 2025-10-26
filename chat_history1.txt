@@ -1,0 +1,10 @@
+
+
+26/10 15:18:39 User: who are you? 
+26/10 15:18:39 BOT: I am BOT, here to assist you with your inquiries. For more information, please visit the website.
+
+26/10 15:18:52 User: what website? 
+26/10 15:18:52 BOT: I recommend visiting the official website for more information.
+
+26/10 15:19:03 User: what official website? 
+26/10 15:19:03 BOT: I recommend visiting the official website relevant to your inquiry for more information.
